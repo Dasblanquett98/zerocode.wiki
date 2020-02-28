@@ -33,7 +33,16 @@ Zerocode goes extra miles and makes these aspects of testing life cycle so simpl
 
 ## What is it good for?
 
-Zerocode makes it easy to create and maintain automated tests with absolute minimum overhead for REST,SOAP, Kafka Real Time Data Streams and much more. It has the best of best ideas and practices from the community to keep it super simple, and the adoption is rapidly growing among the developer/tester community.
+Automated testing of REST APIs or SOAP APIs in a declarative fashion is still difficult in Java compared to the OSS frameworks provided by other programming languages like Python, JavaScript. These languages provide YAML or JSON or Fluent API interfaces or DSLs for easily writing test scenarios.
+Zerocode brings similar simplicity to Java to validate a REST APIs/SOAP APIs in a declarative and configurable way.
+Zerocode intends to solve many other testing challenges such as:
+
+* Running tests in parallel
+* Generating load/stress on the target server
+* Writing tests using YAML, JSON or Java/Kotlin Fluent APIs
+* Switching environments are configurable programmatically
+* Running tests in a containerized way such as Docker
+* Firing tests against multiple hosts in Microservices deployments
 
 ## What are the technologies involved?
 
