@@ -19,9 +19,9 @@ Put simply, Zerocode alleviates pain and brings simplicity to modern API automat
 
 ## How alive is the project:
 
-The project started in 2016 and has been updated since then. Eventhoought from Out/2017 and 
+The project started in 7/Fev/2016 and has been updated since then. Eventhough from Out/2016 and Oct/2017 the number of merged PR were null.
 
-![Activity](/images/activity.png)
+![https://i.imgur.com/Ra2bMPv.png](https://i.imgur.com/Ra2bMPv.png)
 
 
 ## What are the technologies involved?
