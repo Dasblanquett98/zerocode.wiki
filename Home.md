@@ -23,3 +23,7 @@ The project started in 2016 and has been updated since then. Eventhoought from O
 
 ![Activity](/images/activity.png)
 
+
+## What are the technologies involved?
+
+Zerocode is based in Java having JSON and YAML as possible interfaces to inputs.
