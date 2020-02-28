@@ -34,7 +34,11 @@ Zerocode goes extra miles and makes these aspects of testing life cycle so simpl
 ## What is it good for?
 
 Automated testing of REST APIs or SOAP APIs in a declarative fashion is still difficult in Java compared to the OSS frameworks provided by other programming languages like Python, JavaScript. These languages provide YAML or JSON or Fluent API interfaces or DSLs for easily writing test scenarios.
+
+
 Zerocode brings similar simplicity to Java to validate a REST APIs/SOAP APIs in a declarative and configurable way.
+
+
 Zerocode intends to solve many other testing challenges such as:
 
 * Running tests in parallel
