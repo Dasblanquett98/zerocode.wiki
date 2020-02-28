@@ -19,5 +19,5 @@ Put simply, Zerocode alleviates pain and brings simplicity to modern API automat
 
 ## How alive is the project:
 
-![Activity](https://imgur.com/Ra2bMPv)
+![Activity](/images/activity.png)
 
