@@ -23,7 +23,10 @@ The project started in 7/Fev/2016 and has been updated since then. Eventhough fr
 
 ![https://i.imgur.com/Ra2bMPv.png](https://i.imgur.com/Ra2bMPv.png)
 
+## What is it good for?
+
+Zerocode makes it easy to create and maintain automated tests with absolute minimum overhead for REST,SOAP, Kafka Real Time Data Streams and much more. It has the best of best ideas and practices from the community to keep it super simple, and the adoption is rapidly growing among the developer/tester community.
 
 ## What are the technologies involved?
 
-Zerocode is based in Java having JSON and YAML as possible interfaces to inputs.
+Zerocode is developed in Java having JSON and YAML as possible interfaces to inputs.
