@@ -19,5 +19,7 @@ Put simply, Zerocode alleviates pain and brings simplicity to modern API automat
 
 ## How alive is the project:
 
+The project started in 2016 and has been updated since then. Eventhoought from Out/2017 and 
+
 ![Activity](/images/activity.png)
 
